@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vericount"
+version = "1.0.0"
+description = "Reinforcement Learning with Verifiable Rewards (GRPO + 4-bit QLoRA + vLLM) for procedural character-level LLM reasoning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Amit Kumar", email = "kenseiamit@gmail.com"}]
+dependencies = []
+
+[project.optional-dependencies]
+train = [
+  "torch>=2.5.0,<3.0.0",
+  "transformers>=4.45.0,<5.0.0",
+  "trl>=0.15.0",
+  "peft>=0.13.0",
+  "datasets>=3.0.0",
+]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+vericount = "vericount.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
