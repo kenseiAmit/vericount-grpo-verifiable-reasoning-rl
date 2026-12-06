@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/><stop offset="55%" stop-color="#111827"/><stop offset="100%" stop-color="#311042"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899"/><stop offset="50%" stop-color="#A855F7"/><stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="48" y="66" fill="#EC4899" font-family="ui-monospace, monospace" font-size="13" font-weight="700">RLVR POST-TRAINING &amp; ALIGNMENT · SYSTEM #35</text>
+  <text x="48" y="110" fill="#F8FAFC" font-family="Inter, -apple-system, sans-serif" font-size="34" font-weight="800">VeriCount: GRPO Verifiable-Reward Post-Training Engine</text>
+  <text x="48" y="144" fill="#94A3B8" font-family="Inter, sans-serif" font-size="15.5">Qwen2.5-3B 4-bit QLoRA (r=64) · vLLM Rollouts · TRL GRPOTrainer · 5 Deterministic Regex &amp; Multiset Rewards</text>
+  <g transform="translate(48, 178)" font-family="ui-monospace, monospace">
+    <rect x="0" y="0" width="240" height="72" rx="10" fill="#1E293B" stroke="#334155"/><text x="16" y="28" fill="#34D399" font-size="22" font-weight="800">68.6% → 92.3%</text><text x="16" y="52" fill="#94A3B8" font-size="12">+23.7 pp Implied Answer Acc</text>
+    <rect x="260" y="0" width="240" height="72" rx="10" fill="#1E293B" stroke="#334155"/><text x="276" y="28" fill="#60A5FA" font-size="22" font-weight="800">0.985 / 1.00</text><text x="276" y="52" fill="#94A3B8" font-size="12">Stepwise Counting Accuracy</text>
+    <rect x="520" y="0" width="240" height="72" rx="10" fill="#1E293B" stroke="#334155"/><text x="536" y="28" fill="#C084FC" font-size="22" font-weight="800">1.000 Format</text><text x="536" y="52" fill="#94A3B8" font-size="12">Zero Template Bracket Gaming</text>
+    <rect x="780" y="0" width="240" height="72" rx="10" fill="#1E293B" stroke="#334155"/><text x="796" y="28" fill="#FBBF24" font-size="22" font-weight="800">KL = 0.203</text><text x="796" y="52" fill="#94A3B8" font-size="12">100% Factual Recall Preserved</text>
+  </g>
+</svg>
