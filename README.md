@@ -42,3 +42,7 @@
 | ![Full Convergence](docs/images/charts/plot_full.png) | ![Quick Curve](docs/images/charts/plot_quick.png) |
 
 ## Quickstart
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
