@@ -33,3 +33,12 @@
 
 <p align="center">
   <img src="assets/live-demo.svg" alt="VeriCount CLI Telemetry" width="92%" />
+</p>
+
+## Training Reward Convergence Plots
+
+| 125-Step GRPO Convergence | 10-Step Rolling Mean |
+| :---: | :---: |
+| ![Full Convergence](docs/images/charts/plot_full.png) | ![Quick Curve](docs/images/charts/plot_quick.png) |
+
+## Quickstart
